@@ -1,33 +1,3 @@
-// using UnityEngine;
-
-// public class TowerGenerator : MonoBehaviour
-// {
-//     public GameObject layerPrefab;   // Gán prefab Layer_1 vào đây
-//     public int numberOfLayers = 10;  // Số tầng muốn tạo
-//     public float layerHeight = 0.5f; // Khoảng cách giữa các tầng
-
-//     void Start()
-//     {
-//         GenerateTower();
-//     }
-
-//     void GenerateTower()
-//     {
-//         for (int i = 0; i < numberOfLayers; i++)
-//         {
-//             // Tính vị trí theo trục Y: tầng i sẽ cao hơn tầng trước 1 khoảng layerHeight
-//             Vector3 spawnPosition = new Vector3(0, i * layerHeight, 0);
-
-//             // Sinh Layer_1 và gắn vào object hiện tại (Tower) làm cha
-//             GameObject layer = Instantiate(layerPrefab, spawnPosition, Quaternion.identity, transform);
-//         }
-//     }
-// }
-
-
-
-
-
 using UnityEngine;
 using System.Collections.Generic;
 

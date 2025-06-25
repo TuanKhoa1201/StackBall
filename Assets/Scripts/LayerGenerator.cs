@@ -1,39 +1,3 @@
-// using UnityEngine;
-
-// public class LayerGenerator : MonoBehaviour
-// {
-//     public GameObject segmentPrefab;
-//     public int segmentCount = 8;
-//     public float radius = 1.2f;
-
-//     void Start()
-//     {
-//         GenerateLayer();
-//     }
-
-//     void GenerateLayer()
-//     {
-//         float angleStep = 360f / segmentCount;
-
-//         for (int i = 0; i < segmentCount; i++)
-//         {
-//             float angle = i * angleStep;
-//             float rad = angle * Mathf.Deg2Rad;
-
-//             // Tính vị trí quanh hình tròn nhưng cộng thêm vị trí của Layer cha
-//             Vector3 pos = transform.position + new Vector3(Mathf.Sin(rad) * radius, 0f, Mathf.Cos(rad) * radius);
-
-//             Quaternion rot = Quaternion.Euler(0f, angle, 0f);
-
-//             GameObject seg = Instantiate(segmentPrefab, pos, rot, transform);
-//             seg.name = "Segment_" + i;
-//         }
-//     }
-// }
-
-
-
-
 using UnityEngine;
 using System.Collections.Generic;
 
