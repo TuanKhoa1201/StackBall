@@ -20,7 +20,7 @@ public class BallCollision : MonoBehaviour
             rb.linearVelocity = Vector3.up * bounceForce;
 
             // Dừng bóng sau một khoảng delay để cho bóng kịp nảy
-            Invoke(nameof(StopAfterBounce), 0.2f); // Delay 0.2 giây (có thể chỉnh)
+            Invoke(nameof(StopAfterBounce), 0.2f);
             return;
         }
 

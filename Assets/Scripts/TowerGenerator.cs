@@ -17,7 +17,7 @@ public class TowerGenerator : MonoBehaviour
 
     public void GenerateTower()
     {
-        layers.Clear(); // Xóa dữ liệu cũ nếu có
+        layers.Clear();
 
         for (int i = 0; i < numberOfLayers; i++)
         {

@@ -35,7 +35,6 @@ public class LayerGenerator : MonoBehaviour
             float angle = i * angleStep;
             float rad = angle * Mathf.Deg2Rad;
 
-            // Vector3 pos = new Vector3(Mathf.Sin(rad) * radius, 0f, Mathf.Cos(rad) * radius);
             Vector3 pos = transform.position + new Vector3(Mathf.Sin(rad) * radius, 0f, Mathf.Cos(rad) * radius);
 
             Quaternion rot = Quaternion.Euler(0f, angle, 0f);
